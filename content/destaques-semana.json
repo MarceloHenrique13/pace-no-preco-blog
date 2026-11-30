@@ -1,46 +1,46 @@
 {
-  "weekLabel": "10 a 16 de novembro",
-  "updatedAt": "2026-11-10",
+  "weekLabel": "30 de novembro a 6 de dezembro",
+  "updatedAt": "2026-11-30",
   "shoes": [
     {
       "rank": 1,
-      "name": "Fila Racer Speedzone",
-      "brand": "Fila",
-      "affiliateUrl": "https://www.mercadolivre.com.br/fila-racer-speedzone",
-      "image": "/images/shoes/fila-racer.jpg",
-      "bestFor": "ritmos mais rápidos e treinos de qualidade"
+      "name": "Olympikus Corre 5",
+      "brand": "Olympikus",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/olympikus-corre-5.jpg",
+      "bestFor": "rodagens leves, treinos intensos e provas"
     },
     {
       "rank": 2,
-      "name": "Olympikus Corre 4",
-      "brand": "Olympikus",
-      "affiliateUrl": "https://www.mercadolivre.com.br/olympikus-corre-4",
-      "image": "/images/shoes/olympikus-corre.jpg",
-      "bestFor": "volume semanal crescente"
+      "name": "New Balance 1080v15",
+      "brand": "New Balance",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/new-balance-1080v15.jpg",
+      "bestFor": "rodagem diária e treinos longos"
     },
     {
       "rank": 3,
-      "name": "ASICS Dynablast 5",
-      "brand": "ASICS",
-      "affiliateUrl": "https://www.mercadolivre.com.br/asics-dynablast-5",
-      "image": "/images/shoes/asics-dynablast.jpg",
-      "bestFor": "treinos regulares em asfalto"
+      "name": "Fila Float Maxxi 2",
+      "brand": "Fila",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/fila-float-maxxi-2-masculino.jpg",
+      "bestFor": "todos os níveis, no treino diário e na prova"
     },
     {
       "rank": 4,
-      "name": "Mizuno Neo Aura",
-      "brand": "Mizuno",
-      "affiliateUrl": "https://www.mercadolivre.com.br/mizuno-neo-aura",
-      "image": "/images/shoes/mizuno-neo.jpg",
-      "bestFor": "treinos recreativos regulares"
+      "name": "ASICS GEL-Kayano 33",
+      "brand": "ASICS",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/asics-gel-kayano-33.jpg",
+      "bestFor": "corridas que pedem estabilidade e conforto"
     },
     {
       "rank": 5,
-      "name": "Olympikus Challenger 6",
-      "brand": "Olympikus",
-      "affiliateUrl": "https://www.mercadolivre.com.br/olympikus-challenger",
-      "image": "/images/shoes/olympikus-corre.jpg",
-      "bestFor": "iniciantes e uso cotidiano"
+      "name": "Adidas Supernova Rise 3",
+      "brand": "Adidas",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/adidas-supernova-rise-3-feminino.jpg",
+      "bestFor": "treino diário com comodidade e estabilidade"
     }
   ]
 }
