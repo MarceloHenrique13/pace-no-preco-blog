@@ -1,46 +1,46 @@
 {
-  "weekLabel": "10 a 16 de novembro",
-  "updatedAt": "2026-11-10",
+  "weekLabel": "7 a 13 de dezembro",
+  "updatedAt": "2026-12-07",
   "shoes": [
     {
       "rank": 1,
-      "name": "Fila Racer Speedzone",
-      "brand": "Fila",
-      "affiliateUrl": "https://www.mercadolivre.com.br/fila-racer-speedzone",
-      "image": "/images/shoes/fila-racer.jpg",
-      "bestFor": "ritmos mais rápidos e treinos de qualidade"
+      "name": "Mizuno Wave Falcon 5",
+      "brand": "Mizuno",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/mizuno-wave-falcon-5-cinza.jpg",
+      "bestFor": "corridas e caminhadas do dia a dia, a R$ 269,99 no site da Mizuno"
     },
     {
       "rank": 2,
-      "name": "Olympikus Corre 4",
+      "name": "Olympikus Corre Vento 3",
       "brand": "Olympikus",
-      "affiliateUrl": "https://www.mercadolivre.com.br/olympikus-corre-4",
-      "image": "/images/shoes/olympikus-corre.jpg",
-      "bestFor": "volume semanal crescente"
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/olympikus-corre-vento-3-bege.jpg",
+      "bestFor": "quem busca o tênis de corrida mais leve da Olympikus, a R$ 399,99 no site oficial"
     },
     {
       "rank": 3,
-      "name": "ASICS Dynablast 5",
-      "brand": "ASICS",
-      "affiliateUrl": "https://www.mercadolivre.com.br/asics-dynablast-5",
-      "image": "/images/shoes/asics-dynablast.jpg",
-      "bestFor": "treinos regulares em asfalto"
+      "name": "Fila Float Maxxi 2",
+      "brand": "Fila",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/fila-float-maxxi-2-bege.jpg",
+      "bestFor": "treinos diários em qualquer distância, a R$ 449,99 nesta cor no site da Fila"
     },
     {
       "rank": 4,
-      "name": "Mizuno Neo Aura",
-      "brand": "Mizuno",
-      "affiliateUrl": "https://www.mercadolivre.com.br/mizuno-neo-aura",
-      "image": "/images/shoes/mizuno-neo.jpg",
-      "bestFor": "treinos recreativos regulares"
+      "name": "ASICS Versablast 4",
+      "brand": "ASICS",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/asics-versablast-4-preto-azul.jpg",
+      "bestFor": "corridas e o dia a dia, a R$ 499,99 nesta cor no site da ASICS"
     },
     {
       "rank": 5,
-      "name": "Olympikus Challenger 6",
-      "brand": "Olympikus",
-      "affiliateUrl": "https://www.mercadolivre.com.br/olympikus-challenger",
-      "image": "/images/shoes/olympikus-corre.jpg",
-      "bestFor": "iniciantes e uso cotidiano"
+      "name": "New Balance Fresh Foam 680v9",
+      "brand": "New Balance",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/new-balance-fresh-foam-680v9-verde.jpg",
+      "bestFor": "quem corre e calça 38 a 44, a R$ 499,99 nesta cor no site da New Balance"
     }
   ]
 }
