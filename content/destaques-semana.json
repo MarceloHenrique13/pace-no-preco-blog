@@ -1,46 +1,46 @@
 {
-  "weekLabel": "10 a 16 de novembro",
-  "updatedAt": "2026-11-10",
+  "weekLabel": "21 a 27 de dezembro",
+  "updatedAt": "2026-12-21",
   "shoes": [
     {
       "rank": 1,
-      "name": "Fila Racer Speedzone",
-      "brand": "Fila",
-      "affiliateUrl": "https://www.mercadolivre.com.br/fila-racer-speedzone",
-      "image": "/images/shoes/fila-racer.jpg",
-      "bestFor": "ritmos mais rápidos e treinos de qualidade"
+      "name": "Olympikus Corre Max 2",
+      "brand": "Olympikus",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/olympikus-corre-max-2.jpg",
+      "bestFor": "quem busca máximo amortecimento"
     },
     {
       "rank": 2,
-      "name": "Olympikus Corre 4",
-      "brand": "Olympikus",
-      "affiliateUrl": "https://www.mercadolivre.com.br/olympikus-corre-4",
-      "image": "/images/shoes/olympikus-corre.jpg",
-      "bestFor": "volume semanal crescente"
+      "name": "Mizuno Wave Rider 30",
+      "brand": "Mizuno",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/mizuno-wave-rider-30-azul.jpg",
+      "bestFor": "treinos diários e longas distâncias"
     },
     {
       "rank": 3,
-      "name": "ASICS Dynablast 5",
-      "brand": "ASICS",
-      "affiliateUrl": "https://www.mercadolivre.com.br/asics-dynablast-5",
-      "image": "/images/shoes/asics-dynablast.jpg",
-      "bestFor": "treinos regulares em asfalto"
+      "name": "New Balance FuelCell Rebel v5",
+      "brand": "New Balance",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/new-balance-fuelcell-rebel-v5-verde.jpg",
+      "bestFor": "treinos que pedem mais velocidade e leveza"
     },
     {
       "rank": 4,
-      "name": "Mizuno Neo Aura",
-      "brand": "Mizuno",
-      "affiliateUrl": "https://www.mercadolivre.com.br/mizuno-neo-aura",
-      "image": "/images/shoes/mizuno-neo.jpg",
-      "bestFor": "treinos recreativos regulares"
+      "name": "Fila Racer Fastpace",
+      "brand": "Fila",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/fila-racer-fastpace-marinho.jpg",
+      "bestFor": "corredores iniciantes e intermediários"
     },
     {
       "rank": 5,
-      "name": "Olympikus Challenger 6",
-      "brand": "Olympikus",
-      "affiliateUrl": "https://www.mercadolivre.com.br/olympikus-challenger",
-      "image": "/images/shoes/olympikus-corre.jpg",
-      "bestFor": "iniciantes e uso cotidiano"
+      "name": "ASICS GEL-Excite 11",
+      "brand": "ASICS",
+      "affiliateUrl": "https://pendente.invalid/PENDENTE_LINK_AFILIADO",
+      "image": "/images/shoes/asics-gel-excite-11-preto-verde.jpg",
+      "bestFor": "corrida, academia e uso diário"
     }
   ]
 }
